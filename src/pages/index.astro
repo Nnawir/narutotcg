@@ -12,8 +12,10 @@ const sortedNews = [...news].sort((a, b) =>
 );
 const latestPublishedNews = sortedNews[0];
 const latestNews = sortedNews.slice(0, 2);
-const homeQuickUpdates = [...quickUpdates, ...sortedNews].slice(0, 3);
-const featuredCardIds = ['SAMPLE-19', 'SAMPLE-20', 'SAMPLE-21', 'SAMPLE-22'];
+const homeQuickUpdates = [...quickUpdates, ...sortedNews]
+  .sort((a, b) => (b.publishedAt ?? '').localeCompare(a.publishedAt ?? ''))
+  .slice(0, 3);
+const featuredCardIds = ['ST01-001', 'ST02-001', 'ST03-001', 'SAMPLE-22'];
 const homeCards = featuredCardIds.flatMap((id) => {
   const card = cards.find((item) => item.id === id);
   return card ? [card] : [];
