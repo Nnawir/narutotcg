@@ -310,7 +310,12 @@ export const news: NewsArticle[] = [
           'Stay informed about future announcements and discover the cards revealed so far as the June 2027 launch approaches.',
         ],
         links: [
-          { prefix: 'Follow the latest updates in', label: 'News', suffix: ' and explore the revealed cards in', href: '/news/' },
+          {
+            prefix: 'Follow the latest updates in',
+            label: 'News',
+            suffix: ' and explore the revealed cards in',
+            href: '/news/',
+          },
           { prefix: '', label: 'Cards List', suffix: '.', href: '/cards-list/' },
         ],
       },
@@ -548,7 +553,12 @@ export const news: NewsArticle[] = [
           'Keep an eye on future announcements for any new international purchasing opportunities and event updates.',
         ],
         links: [
-          { prefix: 'See the latest updates in', label: 'News', suffix: ' and follow upcoming events on the', href: '/news/' },
+          {
+            prefix: 'See the latest updates in',
+            label: 'News',
+            suffix: ' and follow upcoming events on the',
+            href: '/news/',
+          },
           { prefix: '', label: 'Roadmap', suffix: '.', href: '/news/#roadmap' },
         ],
       },
@@ -594,7 +604,14 @@ export const news: NewsArticle[] = [
           'Players will be able to choose between the Naruto Uzumaki Demo Deck and the Sasuke Uchiha Demo Deck. The events are designed to help new players discover the rules, experience the battle system, and face other Shinobi.',
         ],
         cardIds: ['N01-001', 'N01-012'],
-        links: [{ prefix: 'Learn how to play the Demo Decks in', label: 'Deck Guides', suffix: '.', href: '/deck-guides/' }],
+        links: [
+          {
+            prefix: 'Learn how to play the Demo Decks in',
+            label: 'Deck Guides',
+            suffix: '.',
+            href: '/deck-guides/',
+          },
+        ],
       },
       {
         heading: 'How to participate',
@@ -612,37 +629,72 @@ export const news: NewsArticle[] = [
           {
             name: 'CHAKRA Card — PCC0-C-001',
             description: 'Premium Card Collection Vol.00 — CHAKRA Set.',
-            image: { src: '/Cards/Chakra cards/PCC0-C-001.webp', alt: 'PCC0-C-001 CHAKRA card', width: 480, height: 670 },
+            image: {
+              src: '/Cards/Chakra cards/PCC0-C-001.webp',
+              alt: 'PCC0-C-001 CHAKRA card',
+              width: 480,
+              height: 670,
+            },
           },
           {
             name: 'CHAKRA Card — CP-002',
             description: 'Premium Card Collection Vol.00 — CHAKRA Set.',
-            image: { src: '/Cards/Chakra cards/PCC0-C-002.webp', alt: 'CP-002 CHAKRA card', width: 480, height: 670 },
+            image: {
+              src: '/Cards/Chakra cards/PCC0-C-002.webp',
+              alt: 'CP-002 CHAKRA card',
+              width: 480,
+              height: 670,
+            },
           },
           {
             name: 'CHAKRA Card — CP-003',
             description: 'Premium Card Collection Vol.00 — CHAKRA Set.',
-            image: { src: '/Cards/Chakra cards/PCC0-C-003.webp', alt: 'CP-003 CHAKRA card', width: 480, height: 670 },
+            image: {
+              src: '/Cards/Chakra cards/PCC0-C-003.webp',
+              alt: 'CP-003 CHAKRA card',
+              width: 480,
+              height: 670,
+            },
           },
           {
             name: 'CHAKRA Card — CP-004',
             description: 'Premium Card Collection Vol.00 — CHAKRA Set.',
-            image: { src: '/Cards/Chakra cards/PCC0-C-004.webp', alt: 'CP-004 CHAKRA card', width: 480, height: 670 },
+            image: {
+              src: '/Cards/Chakra cards/PCC0-C-004.webp',
+              alt: 'CP-004 CHAKRA card',
+              width: 480,
+              height: 670,
+            },
           },
           {
             name: 'CHAKRA Card — CP-005',
             description: 'Premium Card Collection Vol.00 — CHAKRA Set.',
-            image: { src: '/Cards/Chakra cards/PCC0-C-005.webp', alt: 'CP-005 CHAKRA card', width: 480, height: 670 },
+            image: {
+              src: '/Cards/Chakra cards/PCC0-C-005.webp',
+              alt: 'CP-005 CHAKRA card',
+              width: 480,
+              height: 670,
+            },
           },
           {
             name: 'Naruto Summon Card',
             description: 'Premium Card Collection Vol.00 — CHAKRA Set.',
-            image: { src: '/Cards/Summon cards/PCC0-S-001.webp', alt: 'PCC0-S-001 Naruto Summon card', width: 600, height: 838 },
+            image: {
+              src: '/Cards/Summon cards/PCC0-S-001.webp',
+              alt: 'PCC0-S-001 Naruto Summon card',
+              width: 600,
+              height: 838,
+            },
           },
           {
             name: 'Official Naruto vs. Sasuke Playmat',
             description: 'Official playmat arriving for the demo event merchandise lineup.',
-            image: { src: '/assets/visuals/playmat.webp', alt: 'Official Naruto vs. Sasuke playmat', width: 642, height: 360 },
+            image: {
+              src: '/assets/visuals/playmat.webp',
+              alt: 'Official Naruto vs. Sasuke playmat',
+              width: 642,
+              height: 360,
+            },
           },
         ],
       },
@@ -665,7 +717,14 @@ export const news: NewsArticle[] = [
             ['March 2027', 'March 21', 'Hokkaido', 'Tournament Center Batroco Sapporo Odori'],
           ],
         },
-        links: [{ prefix: 'Explore the', label: 'Roadmap', suffix: ' and discover the next events.', href: '/news/#roadmap' }],
+        links: [
+          {
+            prefix: 'Explore the',
+            label: 'Roadmap',
+            suffix: ' and discover the next events.',
+            href: '/news/#roadmap',
+          },
+        ],
       },
     ],
     relatedCardIds: [],
@@ -855,7 +914,12 @@ export const news: NewsArticle[] = [
           'Tutorial sessions are for on-site play only: the demo decks cannot be taken home. Registration opens on October 14, 2026 at 11:00 AM CEST through BANDAI TCG+.',
         ],
         links: [
-          { prefix: 'Learn how to play the demo decks in', label: 'Deck Guides', suffix: '.', href: '/deck-guides/' },
+          {
+            prefix: 'Learn how to play the demo decks in',
+            label: 'Deck Guides',
+            suffix: '.',
+            href: '/deck-guides/',
+          },
         ],
       },
       {
@@ -901,7 +965,10 @@ export const news: NewsArticle[] = [
           rows: [
             ['Dates', 'October 28–November 1, 2026'],
             ['Location', 'Piazza Santa Maria, Lucca, Italy'],
-            ['Tutorial sessions', 'Free official sessions; registration through BANDAI TCG+; one session per person'],
+            [
+              'Tutorial sessions',
+              'Free official sessions; registration through BANDAI TCG+; one session per person',
+            ],
             ['Participant gift', 'CP-001 Chakra Card + Logo Sticker for eligible participants'],
             ['Playmat', '$35 + tax; limited daily quantities; one per person'],
             ['Admission', 'Lucca Comics & Games festival admission is required'],
@@ -1247,6 +1314,52 @@ export const news: NewsArticle[] = [
     relatedCardIds: [],
     relatedGuideSlugs: [],
   },
+  {
+    slug: 'jump-festa-2027-leaders-revealed',
+    title: 'Jump Festa 2027: New Leaders Revealed',
+    summary:
+      'Gaara, Sasuke and Naruto arrive as new Starter Deck Leaders, alongside six Leader artworks from ENTER: Naruto Uzumaki.',
+    category: 'Card Reveals',
+    publishedAt: '2026-12-19',
+    sourceLabel: 'NARUTO CARD GAME Jump Festa 2027 reveal',
+    sourceUrl: 'https://www.naruto-cardgame.com/en/welcome/',
+    featured: true,
+    image: {
+      src: '/Cards/ST03/ST03-001.webp',
+      alt: 'Gaara ST03-001 NARUTO CARD GAME Leader card artwork',
+      width: 480,
+      height: 670,
+    },
+    imageOverlayText: 'Jump Festa 2027 Leaders!',
+    showContents: false,
+    confirmedFacts: [],
+    sections: [
+      {
+        heading: 'Three Starter Deck Leaders showcased',
+        paragraphs: [
+          'Gaara, Sasuke and Naruto have officially been showcased at Jump Festa 2027, each bringing a different strategy to NARUTO CARD GAME.',
+          'Gaara ST03-001 focuses on Summon Card activation. Sasuke ST02-001 supports card draw and hand management. Naruto ST01-001 boosts Character Power.',
+        ],
+        cardIds: ['ST03-001', 'ST02-001', 'ST01-001'],
+      },
+      {
+        heading: 'ENTER: Naruto Uzumaki Leader reveal',
+        paragraphs: [
+          'Booster Pack 01 ENTER: Naruto Uzumaki will feature six Leader cards to collect, with six new official NARUTO CARD GAME artworks revealed at Jump Festa 2027.',
+          'The revealed Leaders are Naruto Uzumaki, Jiraiya, Sakura Haruno, Shikamaru Nara, Deidara and Orochimaru.',
+          'Card names, numbers and effects have not been revealed yet. The worldwide launch is scheduled for June 2027.',
+        ],
+        image: {
+          src: '/assets/visuals/N01_leaders.webp',
+          alt: 'ENTER: Naruto Uzumaki Booster Pack Leader artwork reveal',
+          width: 1024,
+          height: 1024,
+        },
+      },
+    ],
+    relatedCardIds: [],
+    relatedGuideSlugs: [],
+  },
 ];
 
 export const quickUpdates: NewsArticle[] = [
@@ -1482,14 +1595,15 @@ export const timelineItems: TimelineItem[] = [
     articleSlug: 'pax-aus-2026-event-information',
   },
   {
-    id: 'tutorial-sessions',
-    title: 'Tutorial Sessions',
-    summary: 'The official roadmap schedules Tutorial Sessions from October 2026 into early 2027.',
+    id: 'premier-demo-events-2027',
+    title: 'Premier Demo Events & Demo Deck Distribution',
+    summary: 'Q1 2027: one million Demo Decks are planned for distribution alongside the Premier Demo Events.',
     type: 'Roadmap',
-    date: '2026-10-01',
-    dateLabel: 'October 2026–early 2027',
-    sourceUrl: 'https://www.naruto-cardgame.com/en/welcome/',
-    articleSlug: 'tutorial-sessions-roadmap',
+    date: '2027-01-01',
+    dateLabel: 'Q1 2027',
+    sourceUrl: '',
+    showSource: false,
+    linkable: false,
   },
   {
     id: 'spiel-essen-2026',
@@ -1567,16 +1681,79 @@ export const timelineItems: TimelineItem[] = [
     articleSlug: 'bandai-card-games-fest-london-2027',
   },
   {
-    id: 'worldwide-release',
-    title: 'Worldwide Release',
-    summary: 'Bandai has confirmed a simultaneous worldwide release; an exact date has not been announced.',
+    id: 'super-pre-release-and-first-products-2027',
+    title: 'Super Pre-Release Events & First Products',
+    summary:
+      'Starting in April, Super Pre-Release Events will run before the June 2027 launch. Q2 2027 also brings Booster Pack 01 and the three Starter Decks, with Limited Starter Set play sessions planned.',
     type: 'Roadmap',
-    date: '2027-06-21',
-    dateLabel: 'Summer 2027',
-    sourceUrl: 'https://www.naruto-cardgame.com/en/welcome/',
-    articleSlug: 'naruto-card-game-worldwide-release-summer-2027',
+    date: '2027-04-01',
+    dateLabel: 'Q2 2027',
+    sourceUrl: '',
+    showSource: false,
+    linkable: false,
+  },
+  {
+    id: 'worldwide-release',
+    title: 'Official Worldwide Release',
+    summary: 'The NARUTO CARD GAME worldwide release is scheduled for June 26, 2027.',
+    type: 'Roadmap',
+    date: '2027-06-26',
+    dateLabel: 'June 26, 2027',
+    sourceUrl: '',
+    showSource: false,
+    linkable: false,
+  },
+  {
+    id: 'championship-roadmap-and-booster-releases',
+    title: 'Championship Roadmap & Booster Releases',
+    summary:
+      'Championship Qualifiers begin in the second half of 2027. Booster Pack 02 arrives in September 2027, Booster Pack 03 in December 2027 and Booster Pack 04 in March 2028.',
+    type: 'Roadmap',
+    date: '2027-09-01',
+    dateLabel: 'Q3 2027–Q1 2028',
+    sourceUrl: '',
+    showSource: false,
+    linkable: false,
+  },
+  {
+    id: 'championship-finals-2028',
+    title: 'Japan & Grand Finals',
+    summary: 'Japan events and the Grand Finals, the NARUTO CARD GAME World Championship, are planned for Q1 2028.',
+    type: 'Roadmap',
+    date: '2028-01-01',
+    dateLabel: 'Q1 2028',
+    sourceUrl: '',
+    showSource: false,
+    linkable: false,
   },
 ];
+const starterDeckCards: Card[] = (
+  [
+    ['ST01-001', 'ST01-001.webp', 'ST01', 'Starter Deck', '/Cards/ST01/'],
+    ['ST02-001', 'ST02-001.webp', 'ST02', 'Starter Deck', '/Cards/ST02/'],
+    ['ST03-001', 'ST03-001.webp', 'ST03', 'Starter Deck', '/Cards/ST03/'],
+  ] as const
+).map(([id, filename, setCode, setName, directory]) => ({
+  id,
+  slug: id.toLowerCase(),
+  name: id,
+  setCode,
+  setName,
+  image: {
+    src: `${directory}${filename}`,
+    alt: `${id} card`,
+    width: 600,
+    height: 837,
+  },
+  confirmedFields: [],
+  updatedAt: '2026-12-19',
+  sourceLabel: 'NarutoCardGuide card archive',
+  sourceUrl: '/cards-list/',
+  printings: [],
+  relatedNewsSlugs: [],
+  relatedGuideSlugs: [],
+}));
+
 const pcc0Cards: Card[] = (
   [
     ['PCC0-C-001', 'PCC0-C-001.webp', 'CHAKRA', 'Chakra Cards', '/Cards/Chakra cards/'],
@@ -1670,7 +1847,7 @@ const specialCards: Card[] = [
   },
 ];
 
-export const cards: Card[] = [...n01Cards, ...specialCards, ...pcc0Cards];
+export const cards: Card[] = [...n01Cards, ...starterDeckCards, ...specialCards, ...pcc0Cards];
 export const guides: Guide[] = [
   {
     slug: 'complete-naruto-card-game-rules',

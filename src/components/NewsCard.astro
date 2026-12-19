@@ -65,7 +65,9 @@ const cardImage = article.image ?? {
             'news-image',
             {
               'news-image-overlay': Boolean(article.imageOverlayText),
-              'news-image-focus-top': article.slug === 'starter-deck-update-product-information-slides',
+              'news-image-focus-top':
+                article.slug === 'starter-deck-update-product-information-slides' ||
+                article.slug === 'jump-festa-2027-leaders-revealed',
             },
           ]}
           style={`--image-ratio: ${cardImage.width} / ${cardImage.height}`}
