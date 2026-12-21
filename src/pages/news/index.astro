@@ -7,7 +7,16 @@ import { news, quickUpdates, timelineItems } from '../../data/content';
 const sortedNews = [...news].sort((a, b) => (b.publishedAt ?? '').localeCompare(a.publishedAt ?? ''));
 const latestNews = [...quickUpdates, ...sortedNews]
   .sort((a, b) => (b.publishedAt ?? '').localeCompare(a.publishedAt ?? ''))
-  .slice(0, 4);
+  .slice(0, 3);
+const latestSummaries: Record<string, string> = {
+  'jump-festa-2027-leaders-revealed': 'Three Starter Deck Leaders and six ENTER: Naruto Uzumaki Leader artworks were revealed.',
+  'orochimaru-sword-of-kusanagi-card-reveal': "Orochimaru's Sword of Kusanagi card has been revealed.",
+  'itachi-uchiha-card-reveal': 'Another Itachi Uchiha card has been revealed for the NARUTO CARD GAME.',
+};
+const latestNewsCards = latestNews.map((article) => ({
+  article,
+  displayArticle: { ...article, summary: latestSummaries[article.slug] ?? article.summary },
+}));
 ---
 
 <BaseLayout
@@ -15,42 +24,34 @@ const latestNews = [...quickUpdates, ...sortedNews]
   description="Official NARUTO CARD GAME news, announced events, and roadmap dates from Bandai."
   canonicalPath="/news/"
 >
-  <header class="page-hero shell news-hero">
-    <p class="eyebrow">Verified reporting</p>
-    <h1>News &amp; Roadmap</h1>
+  <header class="page-hero shell cards-list-hero deck-guides-hero news-hero">
+    <p class="eyebrow card-list-eyebrow">News</p>
+    <h1 class="card-list-title">News &amp; Roadmap</h1>
     <a class="roadmap-jump" href="#roadmap">Roadmap <span aria-hidden="true">↓</span></a>
-    <p>
-      Follow the official NARUTO CARD GAME calendar. Every item links back to Bandai’s official information.
-    </p>
   </header>
 
-  <section class="section shell latest-news" aria-labelledby="latest-news-title">
-    <div class="section-heading">
-      <div>
-        <p class="eyebrow">Quick updates</p>
-        <h2 id="latest-news-title">Latest Updates</h2>
+  <section class="section shell latest-news latest-news-carousel" aria-label="Latest Updates">
+    <div class="latest-news-list" aria-live="off">
+      <div class="latest-news-track">
+        {[...latestNewsCards, ...latestNewsCards].map(({ article, displayArticle }) => (
+          <NewsCard
+            article={displayArticle}
+            compact
+            showImage={false}
+            clickable
+            href={quickUpdates.includes(article) ? '/news/#roadmap' : undefined}
+            previewImage={article.previewImage}
+            actionLabel={article.previewImage ? 'View card' : quickUpdates.includes(article) ? 'Roadmap' : 'Read article'}
+          />
+        ))}
       </div>
-    </div>
-    <div class="latest-news-list">
-      {latestNews.map((article) => (
-        <NewsCard
-          article={article}
-          compact
-          showImage={false}
-          clickable
-          href={quickUpdates.includes(article) ? '/news/#roadmap' : undefined}
-          previewImage={article.previewImage}
-          actionLabel={article.previewImage ? 'View card' : quickUpdates.includes(article) ? 'Roadmap' : 'Read article'}
-        />
-      ))}
     </div>
   </section>
 
   <section class="section shell official-news" aria-labelledby="official-news-title">
     <div class="section-heading">
       <div>
-        <p class="eyebrow">Published by Bandai</p>
-        <h2 id="official-news-title">News Articles</h2>
+        <h2 id="official-news-title" class="eyebrow news-articles-title">Latest News Articles</h2>
       </div>
       <div class="official-news-meta">
         <p class="news-count">{sortedNews.length} news</p>
@@ -103,7 +104,7 @@ const latestNews = [...quickUpdates, ...sortedNews]
   const newsGrid = document.querySelector<HTMLElement>('.official-news .news-grid');
   const loadMoreButton = document.querySelector<HTMLButtonElement>('[data-news-load-more]');
   const newsCards = newsGrid ? [...newsGrid.querySelectorAll<HTMLElement>('[data-news-card]')] : [];
-  const batchSize = 4;
+  const batchSize = 12;
   let visibleCount = batchSize;
 
   const updateNewsVisibility = () => {

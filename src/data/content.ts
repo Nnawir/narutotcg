@@ -43,6 +43,7 @@ export type NewsArticle = {
       secondHref: string;
       after?: string;
     };
+    cta?: { prefix: string; label: string; href: string; suffix?: string };
     eventLinks?: Array<{ title: string; date: string; href: string }>;
     links?: Array<{ label: string; href: string; prefix?: string; suffix?: string }>;
   }>;
@@ -1341,6 +1342,7 @@ export const news: NewsArticle[] = [
           'Gaara ST03-001 focuses on Summon Card activation. Sasuke ST02-001 supports card draw and hand management. Naruto ST01-001 boosts Character Power.',
         ],
         cardIds: ['ST03-001', 'ST02-001', 'ST01-001'],
+        cta: { prefix: 'Explore the revealed cards in', label: 'Cards List', href: '/cards-list/', suffix: '.' },
       },
       {
         heading: 'ENTER: Naruto Uzumaki Leader reveal',
@@ -1355,6 +1357,118 @@ export const news: NewsArticle[] = [
           width: 1024,
           height: 1024,
         },
+      },
+    ],
+    relatedCardIds: [],
+    relatedGuideSlugs: [],
+  },
+  {
+    slug: 'demo-decks-10-changes-gen-con-jump-festa',
+    title: 'New Damage, New Effects: The Demo Decks Have Changed!',
+    summary:
+      'Ten cards differ between the Gen Con 2026 English demo decks and the decks handed out at Jump Festa 2027 in Japan, bringing new damage values, effects and artwork.',
+    category: 'Card Reveals',
+    publishedAt: '2026-12-21',
+    sourceLabel: 'NARUTO CARD GAME Demo Deck comparison',
+    sourceUrl: '/news/',
+    featured: true,
+    image: {
+      src: '/assets/visuals/demo_decks_10_changes.png',
+      alt: 'NARUTO CARD GAME Demo Decks: 10 changes between Gen Con 2026 and Jump Festa 2027',
+      width: 1466,
+      height: 1073,
+    },
+    showContents: false,
+    confirmedFacts: [],
+    sections: [
+      {
+        heading: 'Gen Con 2026 vs Jump Festa 2027',
+        paragraphs: [
+          'Ten cards are different between the first English demo decks shown at Gen Con 2026 and the demo decks handed out in Japan at Jump Festa 2027.',
+          'Naruto and Sasuke EX now deal 4 damage, Gamabunta and Manda rise from 2 to 3 damage, Kakashi and Shisui have cheaper Life costs, Suigetsu has a new effect, and Ino, Jugo and Sakura feature new artwork or stat changes.',
+          'The English print of these updated versions has not been shown yet.',
+        ],
+      },
+      {
+        heading: 'Naruto Uzumaki EX — damage and summon cost changed',
+        paragraphs: [
+          'Before: Cost 1 Character plus 1 Character with 10 or more Power. Damage 3.',
+          'Now: Cost 2 Characters with 10 or more Power. Rush and the On Summon effect remain unchanged, but the damage increases to 4.',
+        ],
+        image: { src: '/Cards/N01/N01-003.webp', alt: 'Naruto Uzumaki EX N01-003 card', width: 480, height: 670 },
+      },
+      {
+        heading: 'Sasuke Uchiha EX — no more K.O., one attacker is stopped',
+        paragraphs: [
+          'Before: Cost 1 Character plus 1 {The Taka} Character. On Summon, K.O. 1 Character. Damage 3.',
+          'Now: Any 2 of your Characters can pay the cost, with no {The Taka} requirement. Rush remains, while On Summon now prevents 1 Leader or Character from attacking during your opponent’s next turn. Damage increases to 4.',
+        ],
+        image: { src: '/Cards/N01/N01-014.webp', alt: 'Sasuke Uchiha EX N01-014 card', width: 480, height: 670 },
+      },
+      {
+        heading: 'Gamabunta EX — Jiraiya can come from the deck',
+        paragraphs: [
+          'Before: On Summon, summon 1 non-EX Naruto, Jiraiya or Minato from the trash only. Damage 2.',
+          'Now: On Summon, summon up to 1 Jiraiya from your deck or trash. Naruto and Minato can no longer be summoned. The cost stays the same, and damage increases to 3.',
+        ],
+        image: { src: '/Cards/N01/N01-005.webp', alt: 'Gamabunta EX N01-005 card', width: 480, height: 670 },
+      },
+      {
+        heading: 'Manda EX — one more damage',
+        paragraphs: [
+          'Before: Damage 2.',
+          'Now: Damage 3. The cost and effect remain unchanged.',
+        ],
+        image: { src: '/Cards/N01/N01-022.webp', alt: 'Manda EX N01-022 card', width: 480, height: 670 },
+      },
+      {
+        heading: 'Kakashi Hatake — Lightning Blade costs 1 Life',
+        paragraphs: [
+          'Before: Lightning Blade negates the opponent’s card, then reduces your Life by 2.',
+          'Now: It still negates the opponent’s card, but the Life cost is reduced to 1.',
+        ],
+        image: { src: '/Cards/N01/N01-009.webp', alt: 'Kakashi Hatake N01-009 card', width: 480, height: 670 },
+      },
+      {
+        heading: 'Shisui Uchiha — no more Chakra lock',
+        paragraphs: [
+          'Before: Koto Amatsukami negates the opponent’s card, then prevents you from turning your CHAKRA face-up until the end of your next turn.',
+          'Now: It negates the opponent’s card, then reduces your Life by 1. Your CHAKRA is no longer locked.',
+        ],
+        image: { src: '/Cards/N01/N01-016.webp', alt: 'Shisui Uchiha N01-016 card', width: 480, height: 670 },
+      },
+      {
+        heading: 'Suigetsu Hozuki — a new top-deck effect',
+        paragraphs: [
+          'Before: Water Transformation Jutsu (Quick) chose 1 Character, summoned Suigetsu, and made that Character unaffected by the opponent’s Supports this turn.',
+          'Now: Suigetsu enters, then you look at the top card of your deck and put it on top or on the bottom. The protection effect is gone.',
+        ],
+        image: { src: '/Cards/N01/N01-021.webp', alt: 'Suigetsu Hozuki N01-021 card', width: 480, height: 670 },
+      },
+      {
+        heading: 'Ino Yamanaka — new art, no effect, new stats',
+        paragraphs: [
+          'Before: 5 Power / 8 HP with the Ino-Shika-Cho effect. With Shikamaru and Choji on the field, all three gained Rush and +5 Power. Damage 2.',
+          'Now: 7 Power / 7 HP with no effect. Damage increases to 3, and the artwork is new.',
+        ],
+        image: { src: '/Cards/N01/N01-011.webp', alt: 'Ino Yamanaka N01-011 card', width: 480, height: 670 },
+      },
+      {
+        heading: 'Jugo — new art, no effect, higher damage',
+        paragraphs: [
+          'Before: 9 Power / 7 HP. When Attacking, reveal the top card of your deck; a non-EX Sasuke or {The Taka} card could be summoned. Damage 2.',
+          'Now: 7 Power / 7 HP with no effect, but damage increases to 3.',
+        ],
+        image: { src: '/Cards/N01/N01-019.webp', alt: 'Jugo N01-019 card', width: 480, height: 670 },
+      },
+      {
+        heading: 'Sakura Haruno — new art, one less damage',
+        paragraphs: [
+          'Before: Damage 2 with the Gen Con 2026 artwork.',
+          'Now: Damage 1 with new Jump Festa 2027 artwork.',
+        ],
+        image: { src: '/Cards/N01/N01-020.webp', alt: 'Sakura Haruno N01-020 card', width: 480, height: 670 },
+        cta: { prefix: 'Compare the revealed cards in', label: 'Cards List', href: '/cards-list/', suffix: '.' },
       },
     ],
     relatedCardIds: [],
