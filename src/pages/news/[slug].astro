@@ -258,6 +258,14 @@ const structuredData = [
                   </a>{section.closingNavigation.after}
                 </p>
               )}
+              {section.cta && (
+                <p class="article-section-cta-wrap">
+                  {section.cta.prefix}{' '}
+                  <a class="text-link article-navigation-link" href={section.cta.href}>
+                    {section.cta.label}
+                  </a>{section.cta.suffix}
+                </p>
+              )}
               {section.eventLinks && (
                 <div class="event-link-grid">
                   {section.eventLinks.map((event) => (
