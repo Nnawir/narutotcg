@@ -63,7 +63,14 @@ const structuredData = [
   canonicalPath={`/news/${article.slug}/`}
   structuredData={structuredData}
 >
-  <div class="shell article-shell news-article-shell">
+  <div
+    class:list={[
+      'shell',
+      'article-shell',
+      'news-article-shell',
+      { 'news-calendar-article': article.slug === 'naruto-card-game-full-calendar-2027-2028' },
+    ]}
+  >
     <Breadcrumbs
       items={[{ label: 'Home', href: '/' }, { label: 'News', href: '/news/' }, { label: article.title }]}
     />
@@ -299,7 +306,7 @@ const structuredData = [
             <nav aria-label="Article contents">
               {article.sections.map((section) => (
                 <a href={`#section-${section.heading.toLowerCase().replaceAll(' ', '-')}`}>
-                  {section.heading}
+                  {section.tocLabel ?? section.heading}
                 </a>
               ))}
             </nav>
