@@ -27,6 +27,7 @@ export type NewsArticle = {
   confirmedFacts: string[];
   sections: Array<{
     heading: string;
+    tocLabel?: string;
     paragraphs: string[];
     image?: ImageAsset;
     additionalImages?: ImageAsset[];
@@ -1474,6 +1475,165 @@ export const news: NewsArticle[] = [
     relatedCardIds: [],
     relatedGuideSlugs: [],
   },
+  {
+    slug: 'naruto-card-game-full-calendar-2027-2028',
+    title: 'Every Date You Need: From First Demos to Grand Finals',
+    summary:
+      'Save the full NARUTO CARD GAME calendar, from January 2027 demo registrations and the first in-store sessions to the June launch, Championship qualifiers and the March 2028 Grand Finals.',
+    category: 'Events',
+    publishedAt: '2026-12-22',
+    sourceLabel: 'NARUTO CARD GAME event and release calendar',
+    sourceUrl: '/news/',
+    featured: true,
+    image: {
+      src: '/assets/visuals/demo_deck_set.webp',
+      alt: 'NARUTO CARD GAME Demo Deck set',
+      width: 869,
+      height: 715,
+    },
+    imageOverlayText: 'Full Calendar 2027–2028',
+    showContents: true,
+    confirmedFacts: [],
+    sections: [
+      {
+        heading: 'The full calendar at a glance',
+        tocLabel: 'Calendar overview',
+        paragraphs: [
+          'Save this calendar to follow the NARUTO CARD GAME journey from the first demo registrations to the worldwide product launch, the Championship qualifiers and the Grand Finals.',
+          'Dates and event details are based on the information currently available and remain subject to change.',
+        ],
+      },
+      {
+        heading: 'January to March 2027: sign-ups and in-store demos',
+        tocLabel: 'January to March 2027',
+        paragraphs: [
+          'Registration for the in-store demos is planned to open on BANDAI TCG+ in January 2027. Free Demo Deck distribution then begins from January through March, ahead of the two Premier Demo Event waves.',
+        ],
+        image: {
+          src: '/assets/visuals/demo_deck_set.webp',
+          alt: 'NARUTO CARD GAME Demo Deck set for in-store demos',
+          width: 869,
+          height: 715,
+        },
+        table: {
+          headers: ['Wave', 'Store', 'Location', 'Dates'],
+          rows: [
+            ['Wave 1', 'Nel Multiverso', 'Caronno Pertusella, Italy', 'Feb 6, 10 & 17'],
+            ['Wave 1', 'KTCards', 'Kaltenkirchen, Germany', 'Feb 13 & 16'],
+            ['Wave 1', 'Play Our Games*', 'Netherlands', 'Feb 9, 12 & 14'],
+            ['Wave 1', 'Elius', 'Gandia, Spain', 'Date TBA'],
+            ['Wave 1', 'Estalia', 'Córdoba, Andalusia, Spain', 'Date TBA'],
+            ['Wave 2', 'Defcon 2.0', 'Castellanza, Italy', 'Feb 19 & 26'],
+            ['Wave 2', 'La Torre Karin Store', 'Zaragoza, Spain', 'Feb 20 & 27'],
+            ['Wave 2', 'Va de Jocs', 'Mataró, Spain', 'Feb 20 & 27'],
+            ['Wave 2', 'TCG Kings', 'Roosendaal, Netherlands', 'Feb 20 & 27'],
+            ['Wave 2', 'Cartas e Dados', 'Florianópolis, Brazil', 'Feb 20 & 21'],
+            ['Wave 2', 'Waffles and Enthusiasm', 'Conshohocken, PA, USA', 'Feb 19 & 26 · 7 PM'],
+            ['Wave 2', 'Pop Stop Poke Shop', 'Bradley Beach, NJ, USA', 'Feb 21 · 3 PM'],
+            ['Wave 2', 'MillenniuM Store', 'Concorezzo, Italy', 'Feb 21 & 28 · 4 PM'],
+            ['Wave 2', 'Toon Kingdom', 'Catania, Italy', 'Date TBA'],
+            ['Community session', 'Cosmic Destroyers', 'Milwaukee, WI, USA', 'Date TBA'],
+            ['Community session', 'Legends', 'USA', 'Date TBA'],
+            ['Community session', 'The Mulligan TCG', 'Chile', 'Date TBA'],
+            ['Standard demo', 'Tea Coffee & Games', 'Providencia, Santiago, Chile', 'March 2027'],
+            ['Standard demo', 'My TCG Academia', 'Torres Vedras, Portugal', 'March 20, 2027'],
+            ['Standard demo', 'Toreka Games', 'Granollers, Spain', 'March 20, 2027'],
+            ['Standard demo', 'Glitch City', 'Guayaquil, Ecuador', 'April 3, 2027'],
+          ],
+        },
+      },
+      {
+        heading: 'Wave 1 and Wave 2: what to expect',
+        tocLabel: 'Waves 1 and 2',
+        paragraphs: [
+          'Wave 1 runs from February 5 to February 19, 2027. Wave 2 runs from February 19 to March 5, 2027. The exact store schedule may differ by location, so check BANDAI TCG+ and the participating store before attending.',
+          'The official Playmat and the Premium Card Collection Vol.00 — CHAKRA Set are associated with the demo event programme. Availability and pricing can vary by event and remaining stock.',
+        ],
+      },
+      {
+        heading: 'April 2027: Super Pre-Release Event',
+        tocLabel: 'April 2027',
+        paragraphs: [
+          'The Super Pre-Release Event begins in April 2027. Participants can get the Limited Starter Set featuring Naruto and Sasuke early, together with a special Summon Card for participants.',
+        ],
+        image: {
+          src: '/assets/visuals/lz-naruto-card-game-super-pre-release-event-avril-2027.webp',
+          alt: 'NARUTO CARD GAME Super Pre-Release Event April 2027 announcement',
+          width: 1024,
+          height: 1024,
+        },
+      },
+      {
+        heading: 'June 25, 2027: worldwide release',
+        tocLabel: 'June 25, 2027',
+        paragraphs: [
+          'Booster Pack NT-01 ENTER: Naruto Uzumaki and the three Starter Decks release worldwide on June 25, 2027.',
+        ],
+        image: {
+          src: '/assets/visuals/display_n01.webp',
+          alt: 'NARUTO CARD GAME NT-01 ENTER: Naruto Uzumaki display',
+          width: 1024,
+          height: 1024,
+        },
+      },
+      {
+        heading: 'June 26, 2027: Japan release and Jump Festa reveals',
+        tocLabel: 'June 26, 2027',
+        paragraphs: [
+          'The Japan release follows on June 26, 2027. The launch period also connects to the Jump Festa 2027 reveals, including a brand-new illustration by Masashi Kishimoto.',
+          'The first four Booster Pack release dates and the competitive Championship Roadmap have also been revealed: NT-01 in June 2027, NT-02 in September 2027, NT-03 in December 2027 and NT-04 in March 2028.',
+        ],
+        image: {
+          src: '/assets/visuals/lz-naruto-card-game-illustration-masashi-kishimoto-booster-01.webp',
+          alt: 'New original Masashi Kishimoto illustration for NARUTO CARD GAME Booster Pack 01',
+          width: 1024,
+          height: 1024,
+        },
+        cardIds: ['SAMPLE-19', 'SAMPLE-20', 'SAMPLE-21'],
+      },
+      {
+        heading: 'August 2027: Championship qualifiers begin',
+        tocLabel: 'August 2027',
+        paragraphs: [
+          'Championship qualifiers begin in August 2027, starting the competitive road toward the NARUTO CARD GAME World Championship.',
+        ],
+      },
+      {
+        heading: 'September 2027 to March 2028: Booster Pack releases',
+        tocLabel: 'September 2027 to March 2028',
+        paragraphs: [
+          'The next booster releases are scheduled throughout the competitive season: NT-02 in September 2027, NT-03 in December 2027 and NT-04 in March 2028.',
+        ],
+        table: {
+          headers: ['Product', 'Planned release'],
+          rows: [
+            ['NT-01 ENTER: Naruto Uzumaki', 'June 25, 2027 worldwide · June 26 in Japan'],
+            ['NT-02', 'September 2027'],
+            ['NT-03', 'December 2027'],
+            ['NT-04', 'March 2028'],
+          ],
+        },
+      },
+      {
+        heading: 'March 2028: Grand Finals',
+        tocLabel: 'March 2028',
+        paragraphs: [
+          'The Grand Finals take place in March 2028, closing the first Championship cycle and crowning the first NARUTO CARD GAME World Champion.',
+        ],
+        closingNavigation: {
+          before: 'Keep following the latest event updates in',
+          firstLabel: 'News',
+          between: 'and explore the revealed cards in',
+          secondLabel: 'Cards List',
+          firstHref: '/news/',
+          secondHref: '/cards-list/',
+          after: '.',
+        },
+      },
+    ],
+    relatedCardIds: [],
+    relatedGuideSlugs: [],
+  },
 ];
 
 export const quickUpdates: NewsArticle[] = [
@@ -1711,13 +1871,24 @@ export const timelineItems: TimelineItem[] = [
   {
     id: 'premier-demo-events-2027',
     title: 'Premier Demo Events & Demo Deck Distribution',
-    summary: 'Q1 2027: one million Demo Decks are planned for distribution alongside the Premier Demo Events.',
+    summary:
+      'January 2027: BANDAI TCG+ sign-ups are planned to open, with free Demo Deck distribution running from January through March ahead of Waves 1 and 2.',
     type: 'Roadmap',
     date: '2027-01-01',
     dateLabel: 'Q1 2027',
     sourceUrl: '',
-    showSource: false,
-    linkable: false,
+    articleSlug: 'naruto-card-game-full-calendar-2027-2028',
+  },
+  {
+    id: 'demo-waves-2027',
+    title: 'In-Store Demo Waves 1 & 2',
+    summary:
+      'Wave 1 runs from February 5 to 19, 2027, followed by Wave 2 from February 19 to March 5, with participating stores across Europe and the Americas.',
+    type: 'Roadmap',
+    date: '2027-02-05',
+    dateLabel: 'February 5–March 5, 2027',
+    sourceUrl: '',
+    articleSlug: 'naruto-card-game-full-calendar-2027-2028',
   },
   {
     id: 'spiel-essen-2026',
@@ -1798,47 +1969,54 @@ export const timelineItems: TimelineItem[] = [
     id: 'super-pre-release-and-first-products-2027',
     title: 'Super Pre-Release Events & First Products',
     summary:
-      'Starting in April, Super Pre-Release Events will run before the June 2027 launch. Q2 2027 also brings Booster Pack 01 and the three Starter Decks, with Limited Starter Set play sessions planned.',
+      'April 2027: the Super Pre-Release Event offers the Limited Starter Set featuring Naruto and Sasuke, plus a special participant Summon Card.',
     type: 'Roadmap',
     date: '2027-04-01',
     dateLabel: 'Q2 2027',
     sourceUrl: '',
-    showSource: false,
-    linkable: false,
+    articleSlug: 'naruto-card-game-full-calendar-2027-2028',
   },
   {
     id: 'worldwide-release',
-    title: 'Official Worldwide Release',
-    summary: 'The NARUTO CARD GAME worldwide release is scheduled for June 26, 2027.',
+    title: 'Worldwide Release: NT-01 and Starter Decks',
+    summary: 'Booster Pack NT-01 ENTER: Naruto Uzumaki and the three Starter Decks release worldwide on June 25, 2027.',
+    type: 'Roadmap',
+    date: '2027-06-25',
+    dateLabel: 'June 25, 2027',
+    sourceUrl: '',
+    articleSlug: 'naruto-card-game-full-calendar-2027-2028',
+  },
+  {
+    id: 'japan-release-2027',
+    title: 'Japan Release & Jump Festa Reveals',
+    summary:
+      'June 26, 2027: the Japan release follows, alongside the Masashi Kishimoto illustration and the revealed Booster Pack release roadmap.',
     type: 'Roadmap',
     date: '2027-06-26',
     dateLabel: 'June 26, 2027',
     sourceUrl: '',
-    showSource: false,
-    linkable: false,
+    articleSlug: 'naruto-card-game-full-calendar-2027-2028',
   },
   {
     id: 'championship-roadmap-and-booster-releases',
-    title: 'Championship Roadmap & Booster Releases',
+    title: 'Championship Qualifiers & Booster Releases',
     summary:
-      'Championship Qualifiers begin in the second half of 2027. Booster Pack 02 arrives in September 2027, Booster Pack 03 in December 2027 and Booster Pack 04 in March 2028.',
+      'August 2027: Championship qualifiers begin. NT-02 follows in September, NT-03 in December and NT-04 in March 2028.',
     type: 'Roadmap',
-    date: '2027-09-01',
-    dateLabel: 'Q3 2027–Q1 2028',
+    date: '2027-08-01',
+    dateLabel: 'August 2027–March 2028',
     sourceUrl: '',
-    showSource: false,
-    linkable: false,
+    articleSlug: 'naruto-card-game-full-calendar-2027-2028',
   },
   {
     id: 'championship-finals-2028',
-    title: 'Japan & Grand Finals',
-    summary: 'Japan events and the Grand Finals, the NARUTO CARD GAME World Championship, are planned for Q1 2028.',
+    title: 'Grand Finals',
+    summary: 'March 2028: the Grand Finals close the first Championship cycle and crown the first NARUTO CARD GAME World Champion.',
     type: 'Roadmap',
-    date: '2028-01-01',
-    dateLabel: 'Q1 2028',
+    date: '2028-03-01',
+    dateLabel: 'March 2028',
     sourceUrl: '',
-    showSource: false,
-    linkable: false,
+    articleSlug: 'naruto-card-game-full-calendar-2027-2028',
   },
 ];
 const starterDeckCards: Card[] = (

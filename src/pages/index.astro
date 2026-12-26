@@ -26,13 +26,6 @@ const beginnerGuides = [...guides].sort((a, b) => a.order - b.order).slice(0, 3)
   fullTitle
   canonicalPath="/"
 >
-  <section class="announcement" aria-label="Release status">
-    <div class="shell">
-      <strong>Arriving June 2027</strong>
-      <span>The NARUTO CARD GAME is scheduled to launch in June 2027.</span>
-    </div>
-  </section>
-
   <section class="home-hero">
     <a class="news-promo" href={latestPublishedNews ? `/news/${latestPublishedNews.slug}/` : '/news/'}>
       <span class="news-promo-badge">New</span>
@@ -72,6 +65,10 @@ const beginnerGuides = [...guides].sort((a, b) => a.order - b.order).slice(0, 3)
       Your hub for NARUTO CARD GAME card reveals, official news, deck guides, and future meta insights. Start
       with the latest content below to discover the essential updates, cards, and information you cannot afford to
       miss as the game develops.
+    </p>
+    <p class="welcome-release">
+      <strong>Arriving June 2027</strong> The NARUTO CARD GAME is scheduled to launch in June 2027. In the meantime,{' '}
+      <a href="/news/">follow the latest news and official updates</a>.
     </p>
   </section>
 
