@@ -34,6 +34,7 @@ export type NewsArticle = {
     rewards?: Array<{ name: string; description: string; image: ImageAsset }>;
     cardIds?: string[];
     table?: { headers: string[]; rows: string[][] };
+    tables?: Array<{ heading: string; headers: string[]; rows: string[][] }>;
     afterImageParagraphs?: string[];
     closingNavigation?: {
       before: string;
@@ -1496,18 +1497,11 @@ export const news: NewsArticle[] = [
     confirmedFacts: [],
     sections: [
       {
-        heading: 'The full calendar at a glance',
-        tocLabel: 'Calendar overview',
+        heading: 'Wave 1 and Wave 2 : January to March 2027',
+        tocLabel: 'January to March 2027 · Waves 1 and 2 demos',
         paragraphs: [
-          'Save this calendar to follow the NARUTO CARD GAME journey from the first demo registrations to the worldwide product launch, the Championship qualifiers and the Grand Finals.',
-          'Dates and event details are based on the information currently available and remain subject to change.',
-        ],
-      },
-      {
-        heading: 'January to March 2027: sign-ups and in-store demos',
-        tocLabel: 'January to March 2027',
-        paragraphs: [
-          'Registration for the in-store demos is planned to open on BANDAI TCG+ in January 2027. Free Demo Deck distribution then begins from January through March, ahead of the two Premier Demo Event waves.',
+          'Wave 1 runs from February 5 to February 19, 2027, and Wave 2 runs from February 19 to March 5, 2027. Registration is planned to open on BANDAI TCG+ in January, with free Demo Deck distribution beginning from January through March.',
+          'Check the tables below to find the participating events closest to you. Store schedules may differ by location, so confirm the details on BANDAI TCG+ before attending.',
         ],
         image: {
           src: '/assets/visuals/demo_deck_set.webp',
@@ -1515,44 +1509,98 @@ export const news: NewsArticle[] = [
           width: 869,
           height: 715,
         },
-        table: {
-          headers: ['Wave', 'Store', 'Location', 'Dates'],
-          rows: [
-            ['Wave 1', 'Nel Multiverso', 'Caronno Pertusella, Italy', 'Feb 6, 10 & 17'],
-            ['Wave 1', 'KTCards', 'Kaltenkirchen, Germany', 'Feb 13 & 16'],
-            ['Wave 1', 'Play Our Games*', 'Netherlands', 'Feb 9, 12 & 14'],
-            ['Wave 1', 'Elius', 'Gandia, Spain', 'Date TBA'],
-            ['Wave 1', 'Estalia', 'Córdoba, Andalusia, Spain', 'Date TBA'],
-            ['Wave 2', 'Defcon 2.0', 'Castellanza, Italy', 'Feb 19 & 26'],
-            ['Wave 2', 'La Torre Karin Store', 'Zaragoza, Spain', 'Feb 20 & 27'],
-            ['Wave 2', 'Va de Jocs', 'Mataró, Spain', 'Feb 20 & 27'],
-            ['Wave 2', 'TCG Kings', 'Roosendaal, Netherlands', 'Feb 20 & 27'],
-            ['Wave 2', 'Cartas e Dados', 'Florianópolis, Brazil', 'Feb 20 & 21'],
-            ['Wave 2', 'Waffles and Enthusiasm', 'Conshohocken, PA, USA', 'Feb 19 & 26 · 7 PM'],
-            ['Wave 2', 'Pop Stop Poke Shop', 'Bradley Beach, NJ, USA', 'Feb 21 · 3 PM'],
-            ['Wave 2', 'MillenniuM Store', 'Concorezzo, Italy', 'Feb 21 & 28 · 4 PM'],
-            ['Wave 2', 'Toon Kingdom', 'Catania, Italy', 'Date TBA'],
-            ['Community session', 'Cosmic Destroyers', 'Milwaukee, WI, USA', 'Date TBA'],
-            ['Community session', 'Legends', 'USA', 'Date TBA'],
-            ['Community session', 'The Mulligan TCG', 'Chile', 'Date TBA'],
-            ['Standard demo', 'Tea Coffee & Games', 'Providencia, Santiago, Chile', 'March 2027'],
-            ['Standard demo', 'My TCG Academia', 'Torres Vedras, Portugal', 'March 20, 2027'],
-            ['Standard demo', 'Toreka Games', 'Granollers, Spain', 'March 20, 2027'],
-            ['Standard demo', 'Glitch City', 'Guayaquil, Ecuador', 'April 3, 2027'],
-          ],
-        },
-      },
-      {
-        heading: 'Wave 1 and Wave 2: what to expect',
-        tocLabel: 'Waves 1 and 2',
-        paragraphs: [
-          'Wave 1 runs from February 5 to February 19, 2027. Wave 2 runs from February 19 to March 5, 2027. The exact store schedule may differ by location, so check BANDAI TCG+ and the participating store before attending.',
-          'The official Playmat and the Premium Card Collection Vol.00 — CHAKRA Set are associated with the demo event programme. Availability and pricing can vary by event and remaining stock.',
+        tables: [
+          {
+            heading: 'Asia',
+            headers: ['Date', 'Store', 'Localisation'],
+            rows: [
+              ['Japan', 'Dragon Star Ikebukuro', 'Tokyo', 'Jan 16'],
+              ['Japan', 'Hobby Station Omiya', 'Saitama', 'Jan 17'],
+              ['Japan', 'Lepton Sun Mall', 'Hiroshima', 'Jan 23'],
+              ['Japan', 'Yellow Submarine Magicers Fukuoka', 'Fukuoka', 'Jan 24'],
+              ['Japan', 'Card Lab Ikebukuro', 'Tokyo', 'Jan 31'],
+              ['Japan', 'Card Box Nihonbashi', 'Osaka', 'Feb 7'],
+              ['Japan', 'Oretan Matsuyama', 'Ehime', 'Feb 11'],
+              ['Japan', 'Fullcomp PLAYERSCENTER Sendai Ekimae', 'Sendai', 'Feb 14'],
+              ['Japan', 'GIRAFULL Kyoto', 'Kyoto', 'Mar 14'],
+              ['Japan', 'TCG Shop 193 Osu', 'Aichi', 'Mar 20'],
+              ['Japan', 'Tournament Center Batroco Sapporo Odori', 'Hokkaido', 'Mar 21'],
+              ['Hong Kong', 'TOP 3 CARD GAME', 'Cheung Sha Wan', 'Jan 11 · 19:30'],
+              ['Hong Kong', 'KEZ TCG SHOP', 'Hung Hom', 'Jan 14 · 20:30'],
+              ['Hong Kong', 'Battle Phase', 'Kwai Chung', 'Jan 24 · 14:30'],
+              ['Hong Kong', 'Carder Toysplace', 'San Po Kong', 'Jan 31 · 15:00'],
+              ['Hong Kong', 'T.O.Y.C. Infinity', 'Central', 'Jan 31 & Feb 21 · 15:00'],
+              ['Hong Kong', 'BTS X 番長', 'Kwun Tong', 'Feb 13 · 16:00'],
+              ['Hong Kong', '異次元卓遊社', 'Tin Hau', 'Feb 14 · 16:00'],
+              ['Philippines', 'PopCulture Community', 'Quezon City', 'Jan 19 · 19:30'],
+              ['Philippines', 'Courtside Galleria', 'Quezon City', 'Feb 7 · 13:00'],
+              ['Indonesia', 'Raku Hobby Shop', 'Surabaya', 'Jan 24 · 14:30'],
+              ['Indonesia', 'Gattchaa Hobby Store', 'Batam', 'Feb 7 · 15:00'],
+              ['Thailand', 'Quest Boardgame', 'Bangkok', 'Jan 9 · 11:00'],
+              ['Thailand', 'Nx Gallery – Esplanade', 'Bangkok', 'Jan 9 · 11:00'],
+              ['Thailand', 'Kluea TCG', 'Bangkok', 'Jan 9 · 13:00'],
+              ['Thailand', 'Shiny Card', 'Bangkok', 'Jan 9 · 19:00'],
+              ['Thailand', 'Fullhouse', 'Nonthaburi', 'Jan 15 · 18:00'],
+              ['Thailand', 'Halouis Home', 'Bangkok', 'Jan 16 · 12:00'],
+              ['Thailand', 'GH_Cardgames', 'Bangkok', 'Jan 16 · 14:00'],
+              ['Thailand', 'BFT Rare Finds Trading', 'Bangkok', 'Jan 30 · 14:30'],
+              ['Malaysia', 'Pixbros Trading', 'Pulau Pinang', 'Jan 9 · 15:00'],
+              ['Malaysia', 'Card Genesis Sdn. Bhd.', 'Kuching', 'Jan 9 · 20:00'],
+              ['Malaysia', 'Toysbar', 'Petaling Jaya', 'Jan 10 · 13:00'],
+              ['Malaysia', 'DeckOutDen Enterprise', 'Kajang', 'Jan 17 · 14:00'],
+              ['Malaysia', 'GAMER MISI', 'Johor', 'Jan 24 · 20:30'],
+              ['Singapore', 'Ah Kit Shop', 'Singapore', 'Jan 16 · 12:00'],
+              ['Singapore', 'Happyland Collectibles', 'Singapore', 'Jan 16 · 16:00'],
+              ['Singapore', 'SC Collection', 'Singapore', 'Jan 22 · 19:30'],
+              ['Singapore', 'Kouriten SG', 'Singapore', 'Feb 13 · 14:00'],
+              ['Taiwan', '玩樂基地 OrionGame Base', 'Taipei', 'Jan 30 · 16:00'],
+              ['Taiwan', 'New Age Card Shop', 'Hsinchu', 'Feb 9 · 13:30'],
+              ['Taiwan', 'Yakima House', 'New Taipei', 'Feb 16 · 19:30'],
+            ],
+          },
+          {
+            heading: 'Europe',
+            headers: ['Date', 'Store', 'Localisation'],
+            rows: [
+              ['Italy', 'Nel Multiverso', 'Caronno Pertusella', 'Feb 6, 10 & 17 · Wave 1'],
+              ['Germany', 'KTCards', 'Kaltenkirchen', 'Feb 13 & 16 · Wave 1'],
+              ['Netherlands', 'Play Our Games*', 'Netherlands', 'Feb 9, 12 & 14 · Wave 1'],
+              ['Spain', 'Elius', 'Gandia', 'Date TBA · Wave 1'],
+              ['Spain', 'Estalia', 'Córdoba, Andalusia', 'Date TBA · Wave 1'],
+              ['Spain', 'TCGmanShop', 'Gijón', 'Feb 6, 14 & 19 · Wave 1'],
+              ['Spain', 'Dragonctstore', 'Cartagena', 'Feb 11, 15 & 18 · Wave 1'],
+              ['Italy', 'Defcon 2.0', 'Castellanza', 'Feb 19 & 26 · Wave 2'],
+              ['Spain', 'La Torre Karin Store', 'Zaragoza', 'Feb 20 & 27 · Wave 2'],
+              ['Spain', 'Va de Jocs', 'Mataró', 'Feb 20 & 27 · Wave 2'],
+              ['Netherlands', 'TCG Kings', 'Roosendaal', 'Feb 20 & 27 · Wave 2'],
+              ['Italy', 'MillenniuM Store', 'Concorezzo', 'Feb 21 & 28 · Wave 2'],
+              ['Italy', 'Toon Kingdom', 'Catania', 'Date TBA · Wave 2'],
+              ['Portugal', 'My TCG Academia', 'Torres Vedras', 'Mar 20'],
+              ['Spain', 'Toreka Games', 'Granollers', 'Mar 20'],
+            ],
+          },
+          {
+            heading: 'Americas',
+            headers: ['Date', 'Store', 'Localisation'],
+            rows: [
+              ['Brazil', 'Cartas e Dados', 'Florianópolis', 'Feb 20 & 21 · Wave 2'],
+              ['Brazil', 'Rockandaxe', 'Goiânia', 'Mar 3 · Wave 2'],
+              ['USA', 'Waffles and Enthusiasm', 'Conshohocken, PA', 'Feb 19 & 26 · 7 PM'],
+              ['USA', 'XP Store', 'Flowery Branch, GA', 'Feb 19 & 24 · 19:00'],
+              ['Canada', "Wizard's Tower", 'Nepean, Ontario', 'Feb 24 & Mar 2 · Time TBA'],
+              ['USA', 'Pop Stop Poke Shop', 'Bradley Beach, NJ', 'Feb 21 · 3 PM'],
+              ['USA', 'Cosmic Destroyers', 'Milwaukee, WI', 'Date TBA'],
+              ['USA', 'Legends', 'USA', 'Date TBA'],
+              ['Chile', 'The Mulligan TCG', 'Chile', 'Date TBA'],
+              ['Chile', 'Tea Coffee & Games', 'Providencia, Santiago', 'March 2027'],
+              ['Ecuador', 'Glitch City', 'Guayaquil', 'Apr 3'],
+            ],
+          },
         ],
       },
       {
-        heading: 'April 2027: Super Pre-Release Event',
-        tocLabel: 'April 2027',
+        heading: 'April 2027 : Super Pre-Release Event',
+        tocLabel: 'April 2027 · Super Pre-Release Event',
         paragraphs: [
           'The Super Pre-Release Event begins in April 2027. Participants can get the Limited Starter Set featuring Naruto and Sasuke early, together with a special Summon Card for participants.',
         ],
@@ -1564,8 +1612,8 @@ export const news: NewsArticle[] = [
         },
       },
       {
-        heading: 'June 25, 2027: worldwide release',
-        tocLabel: 'June 25, 2027',
+        heading: 'June 25, 2027 : worldwide release',
+        tocLabel: 'June 25, 2027 · Worldwide release',
         paragraphs: [
           'Booster Pack NT-01 ENTER: Naruto Uzumaki and the three Starter Decks release worldwide on June 25, 2027.',
         ],
@@ -1577,8 +1625,8 @@ export const news: NewsArticle[] = [
         },
       },
       {
-        heading: 'June 26, 2027: Japan release and Jump Festa reveals',
-        tocLabel: 'June 26, 2027',
+        heading: 'June 26, 2027 : Japan release and Jump Festa reveals',
+        tocLabel: 'June 26, 2027 · Japan release and Jump Festa',
         paragraphs: [
           'The Japan release follows on June 26, 2027. The launch period also connects to the Jump Festa 2027 reveals, including a brand-new illustration by Masashi Kishimoto.',
           'The first four Booster Pack release dates and the competitive Championship Roadmap have also been revealed: NT-01 in June 2027, NT-02 in September 2027, NT-03 in December 2027 and NT-04 in March 2028.',
@@ -1592,15 +1640,15 @@ export const news: NewsArticle[] = [
         cardIds: ['SAMPLE-19', 'SAMPLE-20', 'SAMPLE-21'],
       },
       {
-        heading: 'August 2027: Championship qualifiers begin',
-        tocLabel: 'August 2027',
+        heading: 'August 2027 : Championship qualifiers begin',
+        tocLabel: 'August 2027 · Championship qualifiers',
         paragraphs: [
           'Championship qualifiers begin in August 2027, starting the competitive road toward the NARUTO CARD GAME World Championship.',
         ],
       },
       {
-        heading: 'September 2027 to March 2028: Booster Pack releases',
-        tocLabel: 'September 2027 to March 2028',
+        heading: 'September 2027 to March 2028 : Booster Pack releases',
+        tocLabel: 'September 2027 to March 2028 · Booster Pack releases',
         paragraphs: [
           'The next booster releases are scheduled throughout the competitive season: NT-02 in September 2027, NT-03 in December 2027 and NT-04 in March 2028.',
         ],
@@ -1615,8 +1663,8 @@ export const news: NewsArticle[] = [
         },
       },
       {
-        heading: 'March 2028: Grand Finals',
-        tocLabel: 'March 2028',
+        heading: 'March 2028 : Grand Finals',
+        tocLabel: 'March 2028 · Grand Finals',
         paragraphs: [
           'The Grand Finals take place in March 2028, closing the first Championship cycle and crowning the first NARUTO CARD GAME World Champion.',
         ],

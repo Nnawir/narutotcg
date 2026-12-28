@@ -28,6 +28,28 @@ const renderNewsText = (text: string) =>
     .replace('[[CARDS_LIST]]', '<a class="text-link" href="/cards-list/">Cards List</a>');
 const isZoomableSectionImage = (src: string) =>
   src.startsWith('/Cards/') || src.includes('/product_information_') || src.includes('playmat_lucca') || src.includes('Logo sticker');
+const isCalendarVenueTable = (table: { headers: string[] }) =>
+  article.slug === 'naruto-card-game-full-calendar-2027-2028' && table.headers[0] === 'Date' && table.headers.length === 3;
+const eventDateValue = (value: string) => {
+  const monthOrder: Record<string, number> = {
+    Jan: 1,
+    February: 2,
+    Feb: 2,
+    March: 3,
+    Mar: 3,
+    April: 4,
+    Apr: 4,
+  };
+  const match = value.match(/(January|Jan|February|Feb|March|Mar|April|Apr)\s+(\d{1,2})/);
+  if (!match) return Number.POSITIVE_INFINITY;
+  return (monthOrder[match[1]] ?? 99) * 100 + Number(match[2]);
+};
+const displayTableRows = (table: { headers: string[]; rows: string[][] }) => {
+  if (!isCalendarVenueTable(table)) return table.rows;
+  return [...table.rows]
+    .sort((a, b) => eventDateValue(a[3]) - eventDateValue(b[3]))
+    .map((row) => [row[3], row[1], `${row[2]}, ${row[0]}`]);
+};
 const structuredData = [
   {
     '@context': 'https://schema.org',
@@ -240,6 +262,32 @@ const structuredData = [
                   </table>
                 </div>
               )}
+              {section.tables?.map((table) => (
+                <div class="article-table-group">
+                  <h3
+                    id={`section-${section.heading.toLowerCase().replaceAll(' ', '-')}-${table.heading.toLowerCase().replaceAll(' ', '-')}`}
+                    class="article-table-subheading"
+                  >
+                    {table.heading}
+                  </h3>
+                  <div class="article-table-wrap news-events-table-wrap">
+                    <table>
+                      <thead>
+                        <tr>
+                          {table.headers.map((header) => <th scope="col">{header}</th>)}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {displayTableRows(table).map((row) => (
+                          <tr>
+                            {row.map((cell) => <td>{cell}</td>)}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              ))}
               {section.cardIds && (
                 <div
                   class:list={[
@@ -305,9 +353,19 @@ const structuredData = [
             <h2>On this page</h2>
             <nav aria-label="Article contents">
               {article.sections.map((section) => (
-                <a href={`#section-${section.heading.toLowerCase().replaceAll(' ', '-')}`}>
-                  {section.tocLabel ?? section.heading}
-                </a>
+                <Fragment>
+                  <a href={`#section-${section.heading.toLowerCase().replaceAll(' ', '-')}`}>
+                    {section.tocLabel ?? section.heading}
+                  </a>
+                  {section.tables?.map((table) => (
+                    <a
+                      class="article-aside-subitem"
+                      href={`#section-${section.heading.toLowerCase().replaceAll(' ', '-')}-${table.heading.toLowerCase().replaceAll(' ', '-')}`}
+                    >
+                      {table.heading}
+                    </a>
+                  ))}
+                </Fragment>
               ))}
             </nav>
           </aside>
