@@ -3785,6 +3785,13 @@ h3 {
   margin-left: 0;
   margin-right: auto;
 }
+.news-calendar-article .article-aside {
+  width: calc(100% + 3rem);
+  box-sizing: border-box;
+}
+.news-calendar-article .article-aside nav {
+  gap: 0.2rem;
+}
 .news-calendar-article .article-table-wrap {
   width: min(100%, 56rem);
   margin-inline: auto;
@@ -3796,8 +3803,25 @@ h3 {
 .news-calendar-article .article-table-wrap td {
   padding: 0.55rem 0.6rem;
 }
+.news-calendar-article .article-table-group + .article-table-group {
+  margin-top: 1.65rem;
+}
+.news-calendar-article .article-table-subheading {
+  width: min(100%, 56rem);
+  margin: 1.5rem auto 0.7rem;
+  color: var(--beige);
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
 .news-calendar-article .article-aside a {
   min-height: 34px;
+}
+.news-calendar-article .article-aside .article-aside-subitem {
+  min-height: 28px;
+  padding-left: 1.15rem;
+  color: var(--text-secondary);
+  font-size: 0.86rem;
 }
 .news-calendar-article .booster-release-section .article-table-wrap {
   width: min(100%, 70rem);
@@ -3811,6 +3835,9 @@ h3 {
 }
 @media (min-width: 46rem) {
   .news-calendar-article .article-table-wrap {
+    width: min(100%, 60rem);
+  }
+  .news-calendar-article .article-table-subheading {
     width: min(100%, 60rem);
   }
   .news-calendar-article .booster-release-section .article-table-wrap {
