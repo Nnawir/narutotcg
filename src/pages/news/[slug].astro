@@ -90,7 +90,10 @@ const structuredData = [
       'shell',
       'article-shell',
       'news-article-shell',
-      { 'news-calendar-article': article.slug === 'naruto-card-game-full-calendar-2027-2028' },
+      {
+        'news-calendar-article': article.slug === 'naruto-card-game-full-calendar-2027-2028',
+        'jump-festa-article': article.slug === 'jump-festa-2027-leaders-revealed',
+      },
     ]}
   >
     <Breadcrumbs
@@ -146,7 +149,16 @@ const structuredData = [
           )}
 
           {article.sections.map((section) => (
-            <section aria-labelledby={`section-${section.heading.toLowerCase().replaceAll(' ', '-')}`}>
+            <section
+              class:list={{
+                'jump-festa-after-launch':
+                  article.slug === 'jump-festa-2027-leaders-revealed' && section.heading === 'After the launch',
+                'jump-festa-limited-set':
+                  article.slug === 'jump-festa-2027-leaders-revealed' &&
+                  section.heading === 'April: the Limited Starter Set',
+              }}
+              aria-labelledby={`section-${section.heading.toLowerCase().replaceAll(' ', '-')}`}
+            >
               <h2 id={`section-${section.heading.toLowerCase().replaceAll(' ', '-')}`}>{section.heading}</h2>
               {section.paragraphs.map((paragraph) => (
                 <p set:html={renderNewsText(paragraph)}></p>

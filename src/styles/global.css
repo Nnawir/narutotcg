@@ -3785,6 +3785,23 @@ h3 {
   margin-left: 0;
   margin-right: auto;
 }
+.jump-festa-article .jump-festa-limited-set .article-section-image,
+.jump-festa-article .jump-festa-after-launch .article-section-image {
+  width: min(100%, 30rem);
+  margin-left: 0;
+  margin-right: auto;
+}
+.jump-festa-article .jump-festa-after-launch .article-table-wrap {
+  width: min(100%, 48rem);
+  margin-inline: auto;
+}
+.jump-festa-article .jump-festa-after-launch .article-table-wrap table {
+  font-size: 0.78rem;
+}
+.jump-festa-article .jump-festa-after-launch .article-table-wrap th,
+.jump-festa-article .jump-festa-after-launch .article-table-wrap td {
+  padding: 0.45rem 0.55rem;
+}
 .news-calendar-article .article-aside {
   width: calc(100% + 3rem);
   box-sizing: border-box;
