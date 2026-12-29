@@ -12,7 +12,7 @@ const sortedNews = [...news].sort((a, b) =>
 );
 const latestPublishedNews = sortedNews[0];
 const latestArticlesNews = sortedNews.slice(0, 3);
-const featuredCardIds = ['ST01-001', 'ST02-001', 'ST03-001', 'SAMPLE-22'];
+const featuredCardIds = ['ST01-001', 'ST02-001', 'ST03-001', 'SP-001'];
 const homeCards = featuredCardIds.flatMap((id) => {
   const card = cards.find((item) => item.id === id);
   return card ? [card] : [];
